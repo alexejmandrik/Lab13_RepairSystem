@@ -16,6 +16,11 @@
   <defaultRunMode>ManagedApplication</defaultRunMode>
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
   <usedMobileApplicationFunctionalities>
     <functionality>
       <use>true</use>
@@ -39,12 +44,18 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <subsystems>Subsystem.КадровыйУчет</subsystems>
+  <subsystems>Subsystem.КадровыйУчет</subsystems>
+  <roles>Role.Кадровик</roles>
+  <roles>Role.Кадровик</roles>
   <catalogs>Catalog.Должности</catalogs>
   <catalogs>Catalog.Отделы</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>
   <documents>Document.ЗаявлениеНаОтпуск</documents>
   <documents>Document.ПриказОбУвальнении</documents>
   <documents>Document.ПриказОПриёме</documents>
+  <reports>Report.СписокСотрудниковПоОтделам</reports>
+  <reports>Report.ШтатноеРасписание</reports>
   <informationRegisters>InformationRegister.ГрафикОтпусков</informationRegisters>
   <informationRegisters>InformationRegister.ИсторияНазначений</informationRegisters>
 </mdclass:Configuration>

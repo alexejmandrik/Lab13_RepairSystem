@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d835cfa0-c2fe-4c9c-8167-9eda92ba187d">
+  <name>КадровыйУчет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кадровый учет</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.Должности</content>
+  <content>Catalog.Отделы</content>
+  <content>Catalog.Сотрудники</content>
+  <content>Document.ЗаявлениеНаОтпуск</content>
+  <content>Document.ПриказОбУвальнении</content>
+  <content>Document.ПриказОПриёме</content>
+  <content>Report.СписокСотрудниковПоОтделам</content>
+  <content>Report.ШтатноеРасписание</content>
+  <content>InformationRegister.ГрафикОтпусков</content>
+  <content>InformationRegister.ИсторияНазначений</content>
+</mdclass:Subsystem>

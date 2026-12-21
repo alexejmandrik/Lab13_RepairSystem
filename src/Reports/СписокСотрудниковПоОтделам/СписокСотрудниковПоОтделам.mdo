@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dcc2ffa3-7fed-473d-988d-4f9c79cb7ee3">
+  <producedTypes>
+    <objectType typeId="94f11de3-d0eb-4155-b3c2-45878d0fef8d" valueTypeId="6d76750e-5b94-40e9-9274-997d69e96ef5"/>
+    <managerType typeId="f5b385d6-68d6-472a-807e-dd950fe8b72a" valueTypeId="502b7c2e-aad1-49dd-a3f0-afd5ead8ad95"/>
+  </producedTypes>
+  <name>СписокСотрудниковПоОтделам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Список сотрудников по отделам</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <templates uuid="21eaea8e-11df-4c26-897c-8a7adf7ff0a4">
+    <name>СхемаКомпДан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема комп дан</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

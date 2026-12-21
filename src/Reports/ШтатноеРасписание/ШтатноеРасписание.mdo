@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="27ccfe8e-b8b0-4c58-808f-165f4cfe09b1">
+  <producedTypes>
+    <objectType typeId="e3b96bab-1bee-4894-9610-d68e587ba7bd" valueTypeId="dbaa5972-4290-4841-9891-1bf54486aef4"/>
+    <managerType typeId="446b9ad5-0c8d-4ecf-9d50-1df2d0048572" valueTypeId="175842c7-c83d-4235-9610-a86d3408e097"/>
+  </producedTypes>
+  <name>ШтатноеРасписание</name>
+  <synonym>
+    <key>ru</key>
+    <value>Штатное расписание</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ШтатноеРасписание.Template.ОснСхемаКомпДан</mainDataCompositionSchema>
+  <templates uuid="706f395c-715c-4f9e-9c15-3b3d79ef6865">
+    <name>ОснСхемаКомпДан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Осн схема комп дан</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>
