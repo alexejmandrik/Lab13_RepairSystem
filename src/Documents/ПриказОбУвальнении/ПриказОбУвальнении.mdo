@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5c1056fc-bfd1-418e-ab4f-176e95ad046a">
+  <producedTypes>
+    <objectType typeId="531c2228-cf4c-449c-b71d-09b59f145b96" valueTypeId="31221d0c-eec4-4ea5-954b-bdb1afbfce2e"/>
+    <refType typeId="cee0aedb-4168-4c67-8cfa-19c6785dcc81" valueTypeId="60ba4da5-7629-439c-899c-9947654d9f64"/>
+    <selectionType typeId="4f97591b-83c9-411c-95b5-a6053555a675" valueTypeId="05ec4427-d0dd-4c7c-8c6f-88e2ba6cb498"/>
+    <listType typeId="50e9899a-61cc-4dea-8fb8-3bb7aa1694f3" valueTypeId="83c6856c-2925-43aa-8077-aa7db1e949d8"/>
+    <managerType typeId="cf16af96-3a20-422b-91ca-f529930e85bd" valueTypeId="d1244152-f8a5-4aaf-a033-e9b6d8cfd2d1"/>
+  </producedTypes>
+  <name>ПриказОбУвальнении</name>
+  <synonym>
+    <key>ru</key>
+    <value>Приказ об увальнении</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ПриказОбУвальнении.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="aad6c65d-7164-4489-b417-0d794d97d24a">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e85598b6-af30-4ff4-89a9-ad685f7302dc">
+    <name>ДатаУвальнения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата увальнения</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ac8ac632-a504-4954-a50a-054e287dc041">
+    <name>Причина</name>
+    <synonym>
+      <key>ru</key>
+      <value>Причина</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Document>
