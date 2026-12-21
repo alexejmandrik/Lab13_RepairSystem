@@ -42,4 +42,7 @@
   <catalogs>Catalog.Должности</catalogs>
   <catalogs>Catalog.Отделы</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>
+  <documents>Document.ЗаявлениеНаОтпуск</documents>
+  <documents>Document.ПриказОбУвальнении</documents>
+  <documents>Document.ПриказОПриёме</documents>
 </mdclass:Configuration>
