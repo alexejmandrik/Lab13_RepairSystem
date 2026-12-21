@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c5578ff5-09e3-48df-86a0-8d03ef7c50ee">
+  <producedTypes>
+    <objectType typeId="8efe201e-c315-4b53-ba10-01e6ee0cf6e5" valueTypeId="db478b1f-82b6-4168-be5b-c929ae91d818"/>
+    <refType typeId="ab686d22-97b5-440b-b312-2eaf8773295d" valueTypeId="526b5f14-e722-4ef8-a841-35c8d18765c6"/>
+    <selectionType typeId="b89a0832-7b7f-4408-b0ae-7143f3e05b23" valueTypeId="702c9b4f-2d59-45d4-a261-a90ba6c1d80a"/>
+    <listType typeId="c06ed1f9-97fa-4d41-ba0a-dbe6f28dcbcf" valueTypeId="5474639f-65f2-4ffd-9d4c-870ff0f43e00"/>
+    <managerType typeId="ed74aafd-3c7c-47e2-8ea3-7ec7e9648120" valueTypeId="b352c6a9-7e01-40a5-b54a-f48c4ffe8324"/>
+  </producedTypes>
+  <name>Отделы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отделы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Отделы.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Отделы.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="b52a1ff1-3c1f-4398-bf7f-33f42ef2bf08">
+    <name>КодПодразделения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Код подразделения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a5381edc-78a0-4653-a62f-94f3d828c533">
+    <name>Руководитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Руководитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
