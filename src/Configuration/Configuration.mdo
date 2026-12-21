@@ -45,4 +45,6 @@
   <documents>Document.ЗаявлениеНаОтпуск</documents>
   <documents>Document.ПриказОбУвальнении</documents>
   <documents>Document.ПриказОПриёме</documents>
+  <informationRegisters>InformationRegister.ГрафикОтпусков</informationRegisters>
+  <informationRegisters>InformationRegister.ИсторияНазначений</informationRegisters>
 </mdclass:Configuration>

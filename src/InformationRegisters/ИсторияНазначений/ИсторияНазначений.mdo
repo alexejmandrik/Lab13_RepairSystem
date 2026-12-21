@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="23a68116-5b3c-4169-bcbb-0e6ec0a359c5">
+  <producedTypes>
+    <selectionType typeId="afc7735a-be19-41e7-a472-ef2f1bc9a28a" valueTypeId="7d1d4260-794b-4d07-b739-e81c822e787a"/>
+    <listType typeId="646417b9-6722-4cfb-aaa5-307b8b9d2b6a" valueTypeId="7bf768fb-b240-410c-b5d7-a3feba1a9972"/>
+    <managerType typeId="cc99c59c-0416-4728-bcf1-e4bc5ff67ca5" valueTypeId="7250fd89-5ebd-4a29-adbd-8da79c06601c"/>
+    <recordSetType typeId="8a3cfa0f-de2a-4fe4-b4c0-007c722c2031" valueTypeId="93bf9205-84e4-49fb-9bb9-7ba83c8b0037"/>
+    <recordKeyType typeId="184bf36d-d444-403d-9b59-14fd1eae17cb" valueTypeId="b9feba7c-693c-4232-9bd4-4ab451c63a88"/>
+    <recordType typeId="d5dfab0a-cf07-4c41-ba3c-572134771b6c" valueTypeId="7f381537-a605-4548-8564-320ceed014a7"/>
+    <recordManagerType typeId="7fb06d3b-3163-4938-8851-652b1dd4042d" valueTypeId="14fa692f-5503-42ce-9bef-a479e93b4dea"/>
+  </producedTypes>
+  <name>ИсторияНазначений</name>
+  <synonym>
+    <key>ru</key>
+    <value>История назначений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="7befe8d7-95e4-412f-8432-8bc945c844fc">
+    <name>Отдел</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отдел</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Отделы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="7f28f114-36e6-460d-9daf-52ca086a558b">
+    <name>Должность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Должность</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Должности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="7b6cb51f-8011-420e-9427-cd96441f462e">
+    <name>Оклад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оклад</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>12</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="5bb94fcb-0049-4dc0-ac03-807e8625fb8b">
+    <name>Состояние</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состояние</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>30</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <dimensions uuid="a631316d-67b7-4925-9489-35ba789bcbbb">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>
