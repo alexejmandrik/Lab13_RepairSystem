@@ -17,4 +17,7 @@
   <content>Report.ШтатноеРасписание</content>
   <content>InformationRegister.ГрафикОтпусков</content>
   <content>InformationRegister.ИсторияНазначений</content>
+  <content>BusinessProcess.СогласованиеОтпуска</content>
+  <content>Task.ЗадачаКадровогоУчета</content>
+  <content>Role.Кадровик</content>
 </mdclass:Subsystem>
