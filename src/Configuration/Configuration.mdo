@@ -45,8 +45,6 @@
     <languageCode>ru</languageCode>
   </languages>
   <subsystems>Subsystem.КадровыйУчет</subsystems>
-  <subsystems>Subsystem.КадровыйУчет</subsystems>
-  <roles>Role.Кадровик</roles>
   <roles>Role.Кадровик</roles>
   <catalogs>Catalog.Должности</catalogs>
   <catalogs>Catalog.Отделы</catalogs>
