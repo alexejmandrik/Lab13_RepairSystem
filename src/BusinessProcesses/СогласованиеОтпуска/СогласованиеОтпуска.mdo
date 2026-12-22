@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:BusinessProcess xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c80ff84d-09a2-40e8-8f68-8f8c3ee366bd">
+  <producedTypes>
+    <objectType typeId="7b0569db-08c5-4cea-8dac-e10b5b208c09" valueTypeId="0aa2e744-c02d-4006-bd9f-68fde01756c6"/>
+    <refType typeId="db7a448e-59f9-4e0d-b85a-044dcc08c70b" valueTypeId="2a7e4a85-9b90-42c7-8e20-d90df55aaf36"/>
+    <selectionType typeId="2fe12754-2342-4084-952f-04aa387ac683" valueTypeId="2df42d69-5ab0-411d-bf50-0630c3850146"/>
+    <listType typeId="efdb222c-1ce6-4261-96b9-4bf22c82fc9b" valueTypeId="2877c1ca-063c-492c-9fd4-ff2f9e3aa3e3"/>
+    <managerType typeId="4279cf11-3746-4558-9cea-afdfca1566dd" valueTypeId="df96f1ce-18b0-4c13-9ed9-9a23edd6fa0d"/>
+    <routePointRef typeId="39c5f437-b066-4109-a156-4a750c2e5383" valueTypeId="3cbcb231-9d80-4390-b720-ffe3e7aaa58d"/>
+  </producedTypes>
+  <name>СогласованиеОтпуска</name>
+  <synonym>
+    <key>ru</key>
+    <value>Согласование отпуска</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>BusinessProcess.СогласованиеОтпуска.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <editType>InDialog</editType>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <task>Task.ЗадачаКадровогоУчета</task>
+  <createTaskInPrivilegedMode>true</createTaskInPrivilegedMode>
+  <attributes uuid="4cab0d90-5b8d-4a72-9619-a739abffa481">
+    <name>Заявление</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заявление</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаявлениеНаОтпуск</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <attributes uuid="564ac211-7ec7-4da0-8ee4-b984efbf5fe1">
+    <name>РешениеРуководителя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Решение руководителя</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>30</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+</mdclass:BusinessProcess>

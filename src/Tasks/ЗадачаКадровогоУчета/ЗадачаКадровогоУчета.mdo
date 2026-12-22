@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7208a6e5-94cb-43ad-998b-f86b39c8ed14">
+  <producedTypes>
+    <objectType typeId="045d0d75-e2da-4ae0-a56b-4c2eebf40523" valueTypeId="fa5688af-6cf8-4c9b-a2f2-19ed3e0545d9"/>
+    <refType typeId="ef240f50-e163-4d59-a4d0-8cf740b5c809" valueTypeId="a84b306c-62d1-421c-a054-bcf8748e46c7"/>
+    <selectionType typeId="b2103fb7-6e45-4c6c-a899-c646f289ceaf" valueTypeId="e35f3fd0-8168-4946-933b-ed7b919a6db6"/>
+    <listType typeId="e6ab312f-d9e1-487b-be91-9087b91b1968" valueTypeId="8412ae62-2420-4d9c-a2a5-fa74a5e8595e"/>
+    <managerType typeId="b48f8f80-3975-47d9-a8fd-7b9be307e3c6" valueTypeId="54970bbb-c168-406e-992e-456185699a1f"/>
+  </producedTypes>
+  <name>ЗадачаКадровогоУчета</name>
+  <synonym>
+    <key>ru</key>
+    <value>Задача кадрового учета</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Task.ЗадачаКадровогоУчета.StandardAttribute.Number</inputByString>
+  <inputByString>Task.ЗадачаКадровогоУчета.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <taskNumberAutoPrefix>DontUse</taskNumberAutoPrefix>
+  <descriptionLength>25</descriptionLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <attributes uuid="3a9309e6-056b-4c18-b54a-f1451a46bec6">
+    <name>Исполнитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исполнитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Task>

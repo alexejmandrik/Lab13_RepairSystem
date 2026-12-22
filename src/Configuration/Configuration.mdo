@@ -56,4 +56,6 @@
   <reports>Report.ШтатноеРасписание</reports>
   <informationRegisters>InformationRegister.ГрафикОтпусков</informationRegisters>
   <informationRegisters>InformationRegister.ИсторияНазначений</informationRegisters>
+  <businessProcesses>BusinessProcess.СогласованиеОтпуска</businessProcesses>
+  <tasks>Task.ЗадачаКадровогоУчета</tasks>
 </mdclass:Configuration>
